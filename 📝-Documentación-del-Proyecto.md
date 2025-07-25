@@ -1,4 +1,5 @@
 📌 Proyecto: Gestor de Tareas
+
 Descripción:
 Este es un mini proyecto desarrollado como práctica final del curso de GitHub. Se trata de una aplicación básica en Python que permite crear, listar y eliminar tareas desde la terminal.
 
@@ -46,6 +47,7 @@ jobs:
         run: pip install flake8
       - name: Run flake8
         run: flake8 gestor_tareas.py
+
 Este flujo garantiza que cualquier cambio en el código sea verificado automáticamente para mantener buenas prácticas.
 
 📌 Lecciones Aprendidas
