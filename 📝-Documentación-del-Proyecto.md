@@ -10,6 +10,7 @@ Este es un mini proyecto desarrollado como práctica final del curso de GitHub. 
 ✅ Salir del programa
 
 📁 Estructura del Proyecto
+
 gestor-tareas/
 ├── gestor_tareas.py           # Código fuente principal
 ├── README.md                  # Descripción general del proyecto
@@ -17,8 +18,10 @@ gestor-tareas/
     └── workflows/
         └── linter.yml         # Acción para análisis automático con flake8
 
+
 🧪 Análisis Estático del Código
 Para asegurar la calidad del código, se usó la herramienta flake8. Esta se ejecuta automáticamente mediante GitHub Actions.
+
 
 ✔️ Proceso:
 1. Se instaló flake8 localmente con pip
